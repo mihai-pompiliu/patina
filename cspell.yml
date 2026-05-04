@@ -121,6 +121,7 @@ words:
   - mtrrs
   - nestedfv
   - nocapture
+  - noerror
   - nologo
   - nomem
   - noopt
