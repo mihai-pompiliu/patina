@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["components/*", "core/*", "sdk/*", "patina_dxe_core"]
+members = ["components/*", "core/*", "sdk/*", "patina_dxe_core", "patina_mm_supervisor", "patina_mm_user_core"]
 
 [workspace.package]
 version = "22.0.1"
@@ -31,6 +31,7 @@ log = { version = "0.4", default-features = false }
 memoffset = {version = "0.9.1" }
 num-traits = { version = "0.2", default-features = false }
 patina = { version = "22.0.1", path = "sdk/patina" }
+patina_adv_logger = { version = "22.0.1", path = "components/patina_adv_logger" }
 patina_debugger = { version = "22.0.1", path = "core/patina_debugger" }
 patina_ffs = { version = "22.0.1", path = "sdk/patina_ffs" }
 patina_ffs_extractors = { version = "22.0.1", path = "sdk/patina_ffs_extractors" }
@@ -41,6 +42,8 @@ patina_internal_mm_common = { version = "22.0.1", path = "core/patina_internal_m
 patina_lzma_rs = { version = "0.3.2", default-features = false }
 patina_macro = { version = "22.0.1", path = "sdk/patina_macro" }
 patina_mm = { version = "22.0.1", path = "components/patina_mm" }
+patina_mm_supervisor = { version = "22.0.1", path = "patina_mm_supervisor" }
+patina_mm_user_core = { version = "22.0.1", path = "patina_mm_user_core" }
 patina_mtrr = { version = "1.1.6" }
 patina_paging = { version = "11.0.4" }
 patina_performance = { version = "22.0.1", path = "components/patina_performance" }
